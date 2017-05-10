@@ -2,7 +2,7 @@
 
   This is an overview of the graph JSON structure used in
   BBOP, as well as some incidental discussion of the internals. See
-  the [[https://github.com/kltm/bbop-js/wiki/TopologyGraph][topology graph]] and [[https://github.com/berkeleybop/bbop-graph/wiki/TransitivityGraph][transitivity graph]] pages for the discussion
+  the [[https://github.com/berkeleybop/bbop-graph/wiki/TopologyGraph][topology graph]] and [[https://github.com/berkeleybop/bbop-graph/wiki/TransitivityGraph][transitivity graph]] pages for the discussion
   of specific instances of graph that appear in GOlr.
 
   By convention, these types of graph blobs in GOlr end in "_graph_json".
