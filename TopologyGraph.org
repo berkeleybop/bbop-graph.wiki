@@ -2,7 +2,7 @@
 
   This is a description of the "topology" graphs used in GOlr. This
   document assumes that you are familiar with the JSON used in BBOP JS
-  for [[https://github.com/kltm/bbop-js/wiki/Graph][graphs]] in general.
+  for [[https://github.com/berkeleybop/bbop-graph/wiki/Graph][graphs]] in general.
 
 * Answering a Question
 
