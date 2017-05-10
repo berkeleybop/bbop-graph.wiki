@@ -15,8 +15,8 @@
 
 * The Current State of the Schema
 
-  You can take a direct look at the current [[https://github.com/kltm/amigo/blob/master/golr/solr/conf/schema.xml][schema]] used for AmiGO 2 at
-  GitHub or look the [[https://github.com/kltm/amigo/tree/master/metadata][files]] that it is derived from (using OWLTools).
+  You can take a direct look at the current [[https://github.com/geneontology/amigo/blob/master/golr/solr/conf/schema.xml][schema]] used for AmiGO 2 at
+  GitHub or look the [[https://github.com/geneontology/amigo/tree/master/metadata][files]] that it is derived from (using OWLTools).
 
 * What Are the Fields?
 
